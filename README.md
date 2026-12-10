@@ -37,25 +37,7 @@ npx skills add bridgehsu/sol-skills --skill coingecko -a cursor
 
 仓库需已推到 GitHub；CLI 会扫描 `skills/*/SKILL.md`。
 
-## B. 给商店用（npm / git 依赖）
 
-```json
-"@sol-skills/skills": "github:bridgehsu/sol-skills#v0.1.0"
-```
-
-```ts
-import {
-  listPackagedSkillIds,
-  getPackagedSkillDoc,
-  getPackagedSkillMarkdown,
-} from "@sol-skills/skills";
-```
-
-本地刷新 catalog：
-
-```bash
-pnpm gen
-```
 
 ## 新增技能
 

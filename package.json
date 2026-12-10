@@ -1,6 +1,6 @@
 {
   "name": "@sol-skills/skills",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "private": true,
   "description": "Solana agent skills catalog (SKILL.md) for solskills.com and skills.sh",
   "type": "module",
