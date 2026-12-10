@@ -32,3 +32,14 @@ sol-skills/
 1. 新建 `skills/<slug>/SKILL.md`（`name` 与目录名一致，小写 + 连字符）
 2. frontmatter 必填 `name`、`description`（写清做什么、何时用）
 3. 提交并推送到 GitHub
+
+## 打 tag
+
+工作区干净时，按 `package.json` 的 `version` 打 annotated tag 并推送：
+
+```bash
+pnpm tag              # 例如 version 0.0.1 → v0.0.1
+pnpm tag 0.0.2        # 指定版本（会写回 package.json 并提交）
+pnpm tag --dry-run    # 只预览
+pnpm tag --no-push    # 只本地打 tag
+```
